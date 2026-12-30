@@ -74,3 +74,4 @@ tests/test_core.py
 tests/test_distribution.py
 tests/test_security.py
 tools/check_release.py
+annotations_revised.json

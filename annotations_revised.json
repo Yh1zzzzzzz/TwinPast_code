@@ -1,0 +1,7387 @@
+[
+  {
+    "pair_id": "twinpast_0006",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1680,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 120,
+        "box_xyxy": [
+          42,
+          138,
+          176,
+          256
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 120,
+        "box_xyxy": [
+          0,
+          0,
+          134,
+          118
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0023",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 864,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 24,
+        "box_xyxy": [
+          400,
+          0,
+          640,
+          220
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 24,
+        "box_xyxy": [
+          0,
+          0,
+          240,
+          220
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0036",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1056,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 120,
+        "box_xyxy": [
+          210,
+          150,
+          420,
+          312
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 120,
+        "box_xyxy": [
+          0,
+          0,
+          210,
+          162
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0040",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1476,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 36,
+        "box_xyxy": [
+          210,
+          128,
+          430,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 36,
+        "box_xyxy": [
+          0,
+          0,
+          440,
+          116
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0041",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 996,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 60,
+        "box_xyxy": [
+          290,
+          144,
+          420,
+          282
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 60,
+        "box_xyxy": [
+          248,
+          282,
+          440,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 60,
+        "box_xyxy": [
+          250,
+          0,
+          364,
+          26
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0051",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 912,
+    "critical_masks": [
+      {
+        "start_frame": 72,
+        "end_frame_exclusive": 192,
+        "box_xyxy": [
+          170,
+          40,
+          450,
+          286
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 72,
+        "end_frame_exclusive": 192,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          40
+        ]
+      },
+      {
+        "start_frame": 72,
+        "end_frame_exclusive": 192,
+        "box_xyxy": [
+          0,
+          300,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 72,
+        "end_frame_exclusive": 192,
+        "box_xyxy": [
+          0,
+          40,
+          122,
+          80
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0067",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 563,
+    "critical_masks": [
+      {
+        "start_frame": 216,
+        "end_frame_exclusive": 336,
+        "box_xyxy": [
+          330,
+          170,
+          550,
+          326
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 216,
+        "end_frame_exclusive": 336,
+        "box_xyxy": [
+          0,
+          0,
+          220,
+          156
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0071",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1524,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 36,
+        "box_xyxy": [
+          170,
+          190,
+          400,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 36,
+        "box_xyxy": [
+          0,
+          0,
+          230,
+          170
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0078",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 850,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 34,
+        "box_xyxy": [
+          230,
+          0,
+          374,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 34,
+        "end_frame_exclusive": 68,
+        "box_xyxy": [
+          230,
+          0,
+          374,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0112",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 941,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 101,
+        "box_xyxy": [
+          0,
+          0,
+          510,
+          100
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 101,
+        "box_xyxy": [
+          130,
+          260,
+          640,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0172",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 369,
+    "critical_masks": [
+      {
+        "start_frame": 72,
+        "end_frame_exclusive": 192,
+        "box_xyxy": [
+          410,
+          10,
+          640,
+          270
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 72,
+        "end_frame_exclusive": 192,
+        "box_xyxy": [
+          0,
+          0,
+          230,
+          260
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0185",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 408,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 120,
+        "box_xyxy": [
+          140,
+          170,
+          300,
+          292
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 120,
+        "box_xyxy": [
+          0,
+          0,
+          160,
+          122
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0236",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 960,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 120,
+        "box_xyxy": [
+          472,
+          144,
+          640,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 120,
+        "box_xyxy": [
+          16,
+          80,
+          184,
+          296
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0237",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 888,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 120,
+        "box_xyxy": [
+          470,
+          116,
+          640,
+          278
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 120,
+        "box_xyxy": [
+          314,
+          0,
+          584,
+          102
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0275",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1001,
+    "critical_masks": [
+      {
+        "start_frame": 192,
+        "end_frame_exclusive": 249,
+        "box_xyxy": [
+          300,
+          118,
+          420,
+          332
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 192,
+        "end_frame_exclusive": 249,
+        "box_xyxy": [
+          220,
+          118,
+          300,
+          360
+        ]
+      },
+      {
+        "start_frame": 192,
+        "end_frame_exclusive": 249,
+        "box_xyxy": [
+          220,
+          0,
+          378,
+          40
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0298",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 2172,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 36,
+        "box_xyxy": [
+          20,
+          230,
+          162,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 36,
+        "box_xyxy": [
+          0,
+          0,
+          142,
+          130
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0299",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1092,
+    "critical_masks": [
+      {
+        "start_frame": 216,
+        "end_frame_exclusive": 252,
+        "box_xyxy": [
+          64,
+          0,
+          230,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 216,
+        "end_frame_exclusive": 252,
+        "box_xyxy": [
+          474,
+          0,
+          640,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0301",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 896,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 56,
+        "box_xyxy": [
+          146,
+          120,
+          420,
+          226
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 56,
+        "box_xyxy": [
+          0,
+          254,
+          274,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0307",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1596,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 36,
+        "box_xyxy": [
+          190,
+          48,
+          360,
+          160
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 36,
+        "box_xyxy": [
+          0,
+          0,
+          170,
+          112
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0339",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 885,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 45,
+        "box_xyxy": [
+          226,
+          104,
+          394,
+          250
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 45,
+        "box_xyxy": [
+          236,
+          0,
+          404,
+          68
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 45,
+        "box_xyxy": [
+          236,
+          282,
+          404,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0340",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1812,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 36,
+        "box_xyxy": [
+          174,
+          92,
+          466,
+          270
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 36,
+        "end_frame_exclusive": 72,
+        "box_xyxy": [
+          174,
+          92,
+          466,
+          270
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0019",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1058,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 122,
+        "box_xyxy": [
+          450,
+          0,
+          640,
+          320
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 122,
+        "box_xyxy": [
+          0,
+          0,
+          190,
+          320
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0022",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1190,
+    "critical_masks": [
+      {
+        "start_frame": 336,
+        "end_frame_exclusive": 458,
+        "box_xyxy": [
+          388,
+          76,
+          640,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 336,
+        "end_frame_exclusive": 458,
+        "box_xyxy": [
+          0,
+          0,
+          252,
+          284
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0038",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1058,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 122,
+        "box_xyxy": [
+          0,
+          210,
+          120,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 122,
+        "box_xyxy": [
+          0,
+          0,
+          120,
+          150
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0124",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 986,
+    "critical_masks": [
+      {
+        "start_frame": 336,
+        "end_frame_exclusive": 458,
+        "box_xyxy": [
+          230,
+          180,
+          430,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 336,
+        "end_frame_exclusive": 458,
+        "box_xyxy": [
+          0,
+          0,
+          200,
+          180
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0151",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1058,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 122,
+        "box_xyxy": [
+          490,
+          0,
+          604,
+          320
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 122,
+        "box_xyxy": [
+          0,
+          0,
+          114,
+          320
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0209",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1562,
+    "critical_masks": [
+      {
+        "start_frame": 480,
+        "end_frame_exclusive": 602,
+        "box_xyxy": [
+          0,
+          110,
+          370,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 480,
+        "end_frame_exclusive": 602,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          100
+        ]
+      },
+      {
+        "start_frame": 480,
+        "end_frame_exclusive": 602,
+        "box_xyxy": [
+          490,
+          170,
+          640,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0214",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1058,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 122,
+        "box_xyxy": [
+          458,
+          138,
+          550,
+          282
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 122,
+        "box_xyxy": [
+          0,
+          0,
+          92,
+          144
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0257",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1058,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 122,
+        "box_xyxy": [
+          226,
+          274,
+          466,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 122,
+        "box_xyxy": [
+          0,
+          0,
+          240,
+          86
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0270",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1008,
+    "critical_masks": [
+      {
+        "start_frame": 72,
+        "end_frame_exclusive": 192,
+        "box_xyxy": [
+          218,
+          236,
+          404,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 72,
+        "end_frame_exclusive": 192,
+        "box_xyxy": [
+          0,
+          0,
+          186,
+          124
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0278",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1056,
+    "critical_masks": [
+      {
+        "start_frame": 336,
+        "end_frame_exclusive": 456,
+        "box_xyxy": [
+          430,
+          162,
+          590,
+          340
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 336,
+        "end_frame_exclusive": 456,
+        "box_xyxy": [
+          0,
+          0,
+          160,
+          178
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0285",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 656,
+    "critical_masks": [
+      {
+        "start_frame": 120,
+        "end_frame_exclusive": 240,
+        "box_xyxy": [
+          274,
+          222,
+          554,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 120,
+        "end_frame_exclusive": 240,
+        "box_xyxy": [
+          0,
+          0,
+          280,
+          138
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0286",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 936,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 120,
+        "box_xyxy": [
+          342,
+          0,
+          504,
+          300
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 120,
+        "box_xyxy": [
+          0,
+          0,
+          162,
+          300
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0304",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1058,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 122,
+        "box_xyxy": [
+          112,
+          0,
+          432,
+          190
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 122,
+        "box_xyxy": [
+          450,
+          24,
+          640,
+          344
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0311",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 912,
+    "critical_masks": [
+      {
+        "start_frame": 72,
+        "end_frame_exclusive": 192,
+        "box_xyxy": [
+          354,
+          112,
+          606,
+          300
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 72,
+        "end_frame_exclusive": 192,
+        "box_xyxy": [
+          0,
+          172,
+          252,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0034",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1039,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 79,
+        "box_xyxy": [
+          60,
+          146,
+          290,
+          328
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 79,
+        "box_xyxy": [
+          410,
+          0,
+          640,
+          182
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0044",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 2016,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 96,
+        "box_xyxy": [
+          244,
+          110,
+          366,
+          214
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 96,
+        "box_xyxy": [
+          86,
+          234,
+          208,
+          338
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0046",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 816,
+    "critical_masks": [
+      {
+        "start_frame": 240,
+        "end_frame_exclusive": 336,
+        "box_xyxy": [
+          170,
+          100,
+          540,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 240,
+        "end_frame_exclusive": 336,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          100
+        ]
+      },
+      {
+        "start_frame": 240,
+        "end_frame_exclusive": 336,
+        "box_xyxy": [
+          0,
+          100,
+          120,
+          360
+        ]
+      },
+      {
+        "start_frame": 240,
+        "end_frame_exclusive": 336,
+        "box_xyxy": [
+          540,
+          100,
+          640,
+          110
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0059",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 780,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 60,
+        "box_xyxy": [
+          108,
+          0,
+          340,
+          254
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 60,
+        "box_xyxy": [
+          408,
+          0,
+          640,
+          254
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0062",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 3250,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 106,
+        "box_xyxy": [
+          206,
+          120,
+          444,
+          260
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 106,
+        "box_xyxy": [
+          444,
+          190,
+          640,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0070",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 502,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 118,
+        "box_xyxy": [
+          210,
+          48,
+          426,
+          306
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 118,
+        "box_xyxy": [
+          426,
+          0,
+          560,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 118,
+        "box_xyxy": [
+          80,
+          0,
+          184,
+          72
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0081",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 370,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 130,
+        "box_xyxy": [
+          270,
+          20,
+          390,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 130,
+        "box_xyxy": [
+          62,
+          0,
+          182,
+          340
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0083",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1424,
+    "critical_masks": [
+      {
+        "start_frame": 600,
+        "end_frame_exclusive": 680,
+        "box_xyxy": [
+          214,
+          88,
+          406,
+          234
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 600,
+        "end_frame_exclusive": 680,
+        "box_xyxy": [
+          80,
+          46,
+          208,
+          264
+        ]
+      },
+      {
+        "start_frame": 600,
+        "end_frame_exclusive": 680,
+        "box_xyxy": [
+          208,
+          48,
+          212,
+          80
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0107",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 936,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 72,
+        "box_xyxy": [
+          92,
+          78,
+          320,
+          260
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 72,
+        "box_xyxy": [
+          412,
+          0,
+          640,
+          182
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0116",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 504,
+    "critical_masks": [
+      {
+        "start_frame": 216,
+        "end_frame_exclusive": 288,
+        "box_xyxy": [
+          170,
+          100,
+          510,
+          270
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 216,
+        "end_frame_exclusive": 288,
+        "box_xyxy": [
+          0,
+          0,
+          578,
+          100
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0132",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 624,
+    "critical_masks": [
+      {
+        "start_frame": 384,
+        "end_frame_exclusive": 456,
+        "box_xyxy": [
+          52,
+          28,
+          310,
+          240
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 384,
+        "end_frame_exclusive": 456,
+        "box_xyxy": [
+          382,
+          0,
+          640,
+          212
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0141",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 700,
+    "critical_masks": [
+      {
+        "start_frame": 192,
+        "end_frame_exclusive": 316,
+        "box_xyxy": [
+          240,
+          20,
+          430,
+          306
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 192,
+        "end_frame_exclusive": 316,
+        "box_xyxy": [
+          0,
+          0,
+          190,
+          286
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0155",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 290,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 74,
+        "box_xyxy": [
+          236,
+          110,
+          600,
+          320
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 74,
+        "box_xyxy": [
+          0,
+          0,
+          210,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 74,
+        "box_xyxy": [
+          210,
+          0,
+          224,
+          60
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0162",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 808,
+    "critical_masks": [
+      {
+        "start_frame": 252,
+        "end_frame_exclusive": 352,
+        "box_xyxy": [
+          266,
+          0,
+          604,
+          236
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 252,
+        "end_frame_exclusive": 352,
+        "box_xyxy": [
+          0,
+          0,
+          218,
+          360
+        ]
+      },
+      {
+        "start_frame": 252,
+        "end_frame_exclusive": 352,
+        "box_xyxy": [
+          218,
+          268,
+          232,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0168",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 600,
+    "critical_masks": [
+      {
+        "start_frame": 360,
+        "end_frame_exclusive": 432,
+        "box_xyxy": [
+          0,
+          150,
+          320,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 360,
+        "end_frame_exclusive": 432,
+        "box_xyxy": [
+          0,
+          0,
+          448,
+          150
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0204",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 548,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 92,
+        "box_xyxy": [
+          250,
+          164,
+          460,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 92,
+        "box_xyxy": [
+          80,
+          0,
+          220,
+          294
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0206",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 504,
+    "critical_masks": [
+      {
+        "start_frame": 216,
+        "end_frame_exclusive": 288,
+        "box_xyxy": [
+          76,
+          96,
+          320,
+          244
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 216,
+        "end_frame_exclusive": 288,
+        "box_xyxy": [
+          396,
+          0,
+          640,
+          148
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0208",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 816,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 96,
+        "box_xyxy": [
+          184,
+          188,
+          370,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 96,
+        "box_xyxy": [
+          0,
+          0,
+          186,
+          172
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0272",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 936,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 72,
+        "box_xyxy": [
+          264,
+          30,
+          640,
+          240
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 72,
+        "box_xyxy": [
+          0,
+          248,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 72,
+        "box_xyxy": [
+          0,
+          0,
+          260,
+          28
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0279",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 3216,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 96,
+        "box_xyxy": [
+          244,
+          110,
+          366,
+          214
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 96,
+        "box_xyxy": [
+          86,
+          234,
+          208,
+          338
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0291",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 624,
+    "critical_masks": [
+      {
+        "start_frame": 384,
+        "end_frame_exclusive": 456,
+        "box_xyxy": [
+          282,
+          20,
+          480,
+          210
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 384,
+        "end_frame_exclusive": 456,
+        "box_xyxy": [
+          0,
+          0,
+          198,
+          190
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0017",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 2112,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 192,
+        "box_xyxy": [
+          200,
+          180,
+          400,
+          350
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 192,
+        "box_xyxy": [
+          80,
+          0,
+          280,
+          170
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0028",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 352,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 86,
+        "box_xyxy": [
+          166,
+          14,
+          430,
+          346
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 86,
+        "box_xyxy": [
+          464,
+          0,
+          640,
+          332
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 86,
+        "box_xyxy": [
+          0,
+          0,
+          88,
+          332
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0174",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 319,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 108,
+        "box_xyxy": [
+          272,
+          40,
+          406,
+          210
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 108,
+        "box_xyxy": [
+          100,
+          40,
+          234,
+          210
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0193",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 286,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 110,
+        "box_xyxy": [
+          130,
+          58,
+          476,
+          326
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 110,
+        "box_xyxy": [
+          0,
+          10,
+          120,
+          356
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 110,
+        "box_xyxy": [
+          492,
+          10,
+          640,
+          356
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0220",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1872,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 192,
+        "box_xyxy": [
+          210,
+          124,
+          382,
+          246
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 192,
+        "box_xyxy": [
+          388,
+          40,
+          560,
+          162
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0289",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 345,
+    "critical_masks": [
+      {
+        "start_frame": 72,
+        "end_frame_exclusive": 150,
+        "box_xyxy": [
+          274,
+          30,
+          474,
+          220
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 72,
+        "end_frame_exclusive": 150,
+        "box_xyxy": [
+          50,
+          0,
+          240,
+          200
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0240",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 340,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 100,
+        "box_xyxy": [
+          214,
+          70,
+          570,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 100,
+        "box_xyxy": [
+          0,
+          0,
+          214,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 100,
+        "box_xyxy": [
+          214,
+          0,
+          624,
+          60
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 100,
+        "box_xyxy": [
+          214,
+          60,
+          374,
+          70
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0321",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1152,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 192,
+        "box_xyxy": [
+          158,
+          230,
+          350,
+          350
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 192,
+        "box_xyxy": [
+          80,
+          0,
+          272,
+          120
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0338",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 942,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 102,
+        "box_xyxy": [
+          190,
+          0,
+          408,
+          236
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 102,
+        "box_xyxy": [
+          408,
+          0,
+          560,
+          336
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 102,
+        "box_xyxy": [
+          408,
+          336,
+          502,
+          340
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0015",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1560,
+    "critical_masks": [
+      {
+        "start_frame": 456,
+        "end_frame_exclusive": 600,
+        "box_xyxy": [
+          374,
+          234,
+          440,
+          300
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 456,
+        "end_frame_exclusive": 600,
+        "box_xyxy": [
+          0,
+          0,
+          66,
+          66
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0133",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1968,
+    "critical_masks": [
+      {
+        "start_frame": 624,
+        "end_frame_exclusive": 768,
+        "box_xyxy": [
+          260,
+          250,
+          304,
+          326
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 624,
+        "end_frame_exclusive": 768,
+        "box_xyxy": [
+          0,
+          0,
+          44,
+          76
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0308",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 2016,
+    "critical_masks": [
+      {
+        "start_frame": 192,
+        "end_frame_exclusive": 336,
+        "box_xyxy": [
+          398,
+          234,
+          468,
+          300
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 192,
+        "end_frame_exclusive": 336,
+        "box_xyxy": [
+          0,
+          0,
+          70,
+          66
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0001",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 904,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 122,
+        "box_xyxy": [
+          92,
+          0,
+          548,
+          342
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 242,
+        "end_frame_exclusive": 364,
+        "box_xyxy": [
+          92,
+          0,
+          548,
+          342
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0031",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 794,
+    "critical_masks": [
+      {
+        "start_frame": 240,
+        "end_frame_exclusive": 362,
+        "box_xyxy": [
+          72,
+          0,
+          546,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 482,
+        "end_frame_exclusive": 604,
+        "box_xyxy": [
+          72,
+          0,
+          546,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0002",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 3120,
+    "critical_masks": [
+      {
+        "start_frame": 600,
+        "end_frame_exclusive": 2280,
+        "box_xyxy": [
+          100,
+          100,
+          550,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 600,
+        "end_frame_exclusive": 2280,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          100
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0049",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 914,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 168,
+        "box_xyxy": [
+          0,
+          0,
+          500,
+          260
+        ]
+      },
+      {
+        "start_frame": 168,
+        "end_frame_exclusive": 336,
+        "box_xyxy": [
+          100,
+          0,
+          500,
+          300
+        ]
+      },
+      {
+        "start_frame": 336,
+        "end_frame_exclusive": 505,
+        "box_xyxy": [
+          100,
+          0,
+          500,
+          300
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 168,
+        "box_xyxy": [
+          500,
+          0,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 168,
+        "end_frame_exclusive": 336,
+        "box_xyxy": [
+          500,
+          0,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 336,
+        "end_frame_exclusive": 505,
+        "box_xyxy": [
+          500,
+          0,
+          640,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0060",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 681,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 453,
+        "box_xyxy": [
+          70,
+          100,
+          278,
+          280
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 453,
+        "box_xyxy": [
+          370,
+          60,
+          500,
+          280
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 453,
+        "box_xyxy": [
+          0,
+          280,
+          640,
+          328
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 453,
+        "box_xyxy": [
+          500,
+          36,
+          640,
+          280
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 453,
+        "box_xyxy": [
+          0,
+          30,
+          58,
+          50
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0090",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 768,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 396,
+        "box_xyxy": [
+          60,
+          0,
+          500,
+          300
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 396,
+        "box_xyxy": [
+          500,
+          160,
+          550,
+          300
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 396,
+        "box_xyxy": [
+          500,
+          0,
+          550,
+          160
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 396,
+        "box_xyxy": [
+          120,
+          300,
+          220,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 396,
+        "end_frame_exclusive": 744,
+        "box_xyxy": [
+          60,
+          0,
+          500,
+          300
+        ]
+      },
+      {
+        "start_frame": 396,
+        "end_frame_exclusive": 744,
+        "box_xyxy": [
+          500,
+          160,
+          550,
+          300
+        ]
+      },
+      {
+        "start_frame": 396,
+        "end_frame_exclusive": 744,
+        "box_xyxy": [
+          500,
+          0,
+          550,
+          160
+        ]
+      },
+      {
+        "start_frame": 396,
+        "end_frame_exclusive": 744,
+        "box_xyxy": [
+          120,
+          300,
+          220,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0104",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 4440,
+    "critical_masks": [
+      {
+        "start_frame": 768,
+        "end_frame_exclusive": 1200,
+        "box_xyxy": [
+          80,
+          0,
+          340,
+          220
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 768,
+        "end_frame_exclusive": 1200,
+        "box_xyxy": [
+          340,
+          0,
+          560,
+          260
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0115",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1743,
+    "critical_masks": [
+      {
+        "start_frame": 240,
+        "end_frame_exclusive": 663,
+        "box_xyxy": [
+          180,
+          100,
+          440,
+          320
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 240,
+        "end_frame_exclusive": 663,
+        "box_xyxy": [
+          440,
+          0,
+          560,
+          360
+        ]
+      },
+      {
+        "start_frame": 240,
+        "end_frame_exclusive": 663,
+        "box_xyxy": [
+          80,
+          0,
+          180,
+          140
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0123",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 911,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 474,
+        "box_xyxy": [
+          120,
+          60,
+          510,
+          320
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 474,
+        "box_xyxy": [
+          380,
+          320,
+          580,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 474,
+        "box_xyxy": [
+          510,
+          180,
+          580,
+          320
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 474,
+        "box_xyxy": [
+          340,
+          318,
+          380,
+          340
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 474,
+        "box_xyxy": [
+          0,
+          0,
+          120,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0134",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 2424,
+    "critical_masks": [
+      {
+        "start_frame": 288,
+        "end_frame_exclusive": 864,
+        "box_xyxy": [
+          80,
+          0,
+          360,
+          320
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 288,
+        "end_frame_exclusive": 864,
+        "box_xyxy": [
+          360,
+          0,
+          580,
+          320
+        ]
+      },
+      {
+        "start_frame": 288,
+        "end_frame_exclusive": 864,
+        "box_xyxy": [
+          80,
+          320,
+          560,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0139",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 624,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 432,
+        "box_xyxy": [
+          0,
+          0,
+          260,
+          150
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 432,
+        "box_xyxy": [
+          0,
+          150,
+          520,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 432,
+        "box_xyxy": [
+          400,
+          0,
+          640,
+          90
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0140",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1207,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 444,
+        "box_xyxy": [
+          0,
+          0,
+          300,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 444,
+        "box_xyxy": [
+          300,
+          140,
+          450,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 444,
+        "box_xyxy": [
+          300,
+          0,
+          430,
+          140
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 444,
+        "box_xyxy": [
+          450,
+          0,
+          640,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0197",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 3091,
+    "critical_masks": [
+      {
+        "start_frame": 736,
+        "end_frame_exclusive": 1472,
+        "box_xyxy": [
+          0,
+          0,
+          460,
+          300
+        ]
+      },
+      {
+        "start_frame": 736,
+        "end_frame_exclusive": 1472,
+        "box_xyxy": [
+          460,
+          180,
+          590,
+          270
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 1592,
+        "end_frame_exclusive": 2328,
+        "box_xyxy": [
+          0,
+          0,
+          460,
+          300
+        ]
+      },
+      {
+        "start_frame": 1592,
+        "end_frame_exclusive": 2328,
+        "box_xyxy": [
+          460,
+          180,
+          590,
+          270
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0200",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 628,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 280,
+        "box_xyxy": [
+          160,
+          0,
+          480,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 280,
+        "box_xyxy": [
+          480,
+          0,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 280,
+        "box_xyxy": [
+          0,
+          0,
+          160,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0224",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 2404,
+    "critical_masks": [
+      {
+        "start_frame": 192,
+        "end_frame_exclusive": 844,
+        "box_xyxy": [
+          220,
+          40,
+          450,
+          260
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 192,
+        "end_frame_exclusive": 844,
+        "box_xyxy": [
+          80,
+          0,
+          218,
+          360
+        ]
+      },
+      {
+        "start_frame": 192,
+        "end_frame_exclusive": 844,
+        "box_xyxy": [
+          450,
+          0,
+          496,
+          20
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0225",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1920,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 960,
+        "box_xyxy": [
+          190,
+          0,
+          430,
+          180
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 960,
+        "box_xyxy": [
+          80,
+          180,
+          320,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0235",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 408,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 288,
+        "box_xyxy": [
+          90,
+          0,
+          620,
+          210
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 288,
+        "box_xyxy": [
+          280,
+          210,
+          600,
+          320
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 288,
+        "box_xyxy": [
+          250,
+          210,
+          280,
+          310
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 288,
+        "box_xyxy": [
+          0,
+          210,
+          250,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0239",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 761,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 324,
+        "box_xyxy": [
+          80,
+          0,
+          500,
+          320
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 324,
+        "end_frame_exclusive": 648,
+        "box_xyxy": [
+          80,
+          0,
+          500,
+          320
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0309",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 2280,
+    "critical_masks": [
+      {
+        "start_frame": 288,
+        "end_frame_exclusive": 1080,
+        "box_xyxy": [
+          80,
+          0,
+          460,
+          320
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 1200,
+        "end_frame_exclusive": 1992,
+        "box_xyxy": [
+          80,
+          0,
+          460,
+          320
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0313",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1968,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 1008,
+        "box_xyxy": [
+          190,
+          0,
+          430,
+          180
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 1008,
+        "box_xyxy": [
+          80,
+          180,
+          320,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0314",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 765,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 252,
+        "box_xyxy": [
+          40,
+          0,
+          500,
+          280
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 252,
+        "box_xyxy": [
+          40,
+          280,
+          300,
+          340
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 252,
+        "end_frame_exclusive": 504,
+        "box_xyxy": [
+          40,
+          0,
+          500,
+          280
+        ]
+      },
+      {
+        "start_frame": 252,
+        "end_frame_exclusive": 504,
+        "box_xyxy": [
+          40,
+          280,
+          300,
+          340
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0322",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 999,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 591,
+        "box_xyxy": [
+          240,
+          0,
+          520,
+          300
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 591,
+        "box_xyxy": [
+          0,
+          300,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 591,
+        "box_xyxy": [
+          520,
+          0,
+          640,
+          300
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 591,
+        "box_xyxy": [
+          0,
+          0,
+          120,
+          80
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0325",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 3408,
+    "critical_masks": [
+      {
+        "start_frame": 480,
+        "end_frame_exclusive": 1488,
+        "box_xyxy": [
+          80,
+          50,
+          440,
+          320
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 480,
+        "end_frame_exclusive": 1488,
+        "box_xyxy": [
+          440,
+          0,
+          600,
+          360
+        ]
+      },
+      {
+        "start_frame": 480,
+        "end_frame_exclusive": 1488,
+        "box_xyxy": [
+          80,
+          0,
+          440,
+          50
+        ]
+      },
+      {
+        "start_frame": 480,
+        "end_frame_exclusive": 1488,
+        "box_xyxy": [
+          80,
+          320,
+          440,
+          360
+        ]
+      },
+      {
+        "start_frame": 480,
+        "end_frame_exclusive": 1488,
+        "box_xyxy": [
+          60,
+          0,
+          80,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0093",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 824,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 415,
+        "box_xyxy": [
+          150,
+          0,
+          460,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 415,
+        "box_xyxy": [
+          460,
+          0,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 415,
+        "box_xyxy": [
+          20,
+          0,
+          150,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0147",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 2069,
+    "critical_masks": [
+      {
+        "start_frame": 660,
+        "end_frame_exclusive": 989,
+        "box_xyxy": [
+          70,
+          0,
+          570,
+          340
+        ]
+      },
+      {
+        "start_frame": 660,
+        "end_frame_exclusive": 989,
+        "box_xyxy": [
+          20,
+          90,
+          70,
+          240
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 1109,
+        "end_frame_exclusive": 1438,
+        "box_xyxy": [
+          70,
+          0,
+          570,
+          340
+        ]
+      },
+      {
+        "start_frame": 1109,
+        "end_frame_exclusive": 1438,
+        "box_xyxy": [
+          20,
+          90,
+          70,
+          240
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0226",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 622,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 250,
+        "box_xyxy": [
+          70,
+          0,
+          640,
+          300
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 250,
+        "box_xyxy": [
+          310,
+          300,
+          510,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 346,
+        "end_frame_exclusive": 596,
+        "box_xyxy": [
+          70,
+          0,
+          640,
+          300
+        ]
+      },
+      {
+        "start_frame": 346,
+        "end_frame_exclusive": 596,
+        "box_xyxy": [
+          310,
+          300,
+          510,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0024",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 557,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 50,
+        "box_xyxy": [
+          180,
+          120,
+          620,
+          360
+        ]
+      },
+      {
+        "start_frame": 24,
+        "end_frame_exclusive": 50,
+        "box_xyxy": [
+          180,
+          0,
+          460,
+          200
+        ]
+      },
+      {
+        "start_frame": 50,
+        "end_frame_exclusive": 72,
+        "box_xyxy": [
+          0,
+          100,
+          320,
+          360
+        ]
+      },
+      {
+        "start_frame": 50,
+        "end_frame_exclusive": 72,
+        "box_xyxy": [
+          410,
+          100,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 50,
+        "end_frame_exclusive": 72,
+        "box_xyxy": [
+          180,
+          180,
+          410,
+          280
+        ]
+      },
+      {
+        "start_frame": 72,
+        "end_frame_exclusive": 96,
+        "box_xyxy": [
+          0,
+          100,
+          360,
+          320
+        ]
+      },
+      {
+        "start_frame": 72,
+        "end_frame_exclusive": 96,
+        "box_xyxy": [
+          180,
+          0,
+          470,
+          260
+        ]
+      },
+      {
+        "start_frame": 96,
+        "end_frame_exclusive": 120,
+        "box_xyxy": [
+          0,
+          120,
+          360,
+          320
+        ]
+      },
+      {
+        "start_frame": 96,
+        "end_frame_exclusive": 120,
+        "box_xyxy": [
+          260,
+          0,
+          500,
+          260
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 50,
+        "box_xyxy": [
+          620,
+          120,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 50,
+        "end_frame_exclusive": 72,
+        "box_xyxy": [
+          0,
+          0,
+          450,
+          100
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 240,
+        "end_frame_exclusive": 290,
+        "box_xyxy": [
+          180,
+          120,
+          620,
+          360
+        ]
+      },
+      {
+        "start_frame": 264,
+        "end_frame_exclusive": 290,
+        "box_xyxy": [
+          180,
+          0,
+          460,
+          200
+        ]
+      },
+      {
+        "start_frame": 290,
+        "end_frame_exclusive": 312,
+        "box_xyxy": [
+          0,
+          100,
+          320,
+          360
+        ]
+      },
+      {
+        "start_frame": 290,
+        "end_frame_exclusive": 312,
+        "box_xyxy": [
+          410,
+          100,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 290,
+        "end_frame_exclusive": 312,
+        "box_xyxy": [
+          180,
+          180,
+          410,
+          280
+        ]
+      },
+      {
+        "start_frame": 312,
+        "end_frame_exclusive": 336,
+        "box_xyxy": [
+          0,
+          100,
+          360,
+          320
+        ]
+      },
+      {
+        "start_frame": 312,
+        "end_frame_exclusive": 336,
+        "box_xyxy": [
+          180,
+          0,
+          470,
+          260
+        ]
+      },
+      {
+        "start_frame": 336,
+        "end_frame_exclusive": 360,
+        "box_xyxy": [
+          0,
+          120,
+          360,
+          320
+        ]
+      },
+      {
+        "start_frame": 336,
+        "end_frame_exclusive": 360,
+        "box_xyxy": [
+          260,
+          0,
+          500,
+          260
+        ]
+      },
+      {
+        "start_frame": 240,
+        "end_frame_exclusive": 290,
+        "box_xyxy": [
+          620,
+          120,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 290,
+        "end_frame_exclusive": 312,
+        "box_xyxy": [
+          0,
+          0,
+          450,
+          100
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0295",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1488,
+    "critical_masks": [
+      {
+        "start_frame": 408,
+        "end_frame_exclusive": 768,
+        "box_xyxy": [
+          100,
+          0,
+          640,
+          300
+        ]
+      },
+      {
+        "start_frame": 408,
+        "end_frame_exclusive": 768,
+        "box_xyxy": [
+          100,
+          300,
+          640,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 888,
+        "end_frame_exclusive": 1248,
+        "box_xyxy": [
+          100,
+          0,
+          640,
+          300
+        ]
+      },
+      {
+        "start_frame": 888,
+        "end_frame_exclusive": 1248,
+        "box_xyxy": [
+          100,
+          300,
+          640,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0058",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1412,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 644,
+        "box_xyxy": [
+          176,
+          0,
+          470,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 644,
+        "box_xyxy": [
+          0,
+          0,
+          146,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 644,
+        "box_xyxy": [
+          492,
+          0,
+          640,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0262",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1747,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 840,
+        "box_xyxy": [
+          180,
+          60,
+          580,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 840,
+        "box_xyxy": [
+          0,
+          0,
+          180,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0263",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1591,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 751,
+        "box_xyxy": [
+          160,
+          60,
+          550,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 814,
+        "end_frame_exclusive": 1565,
+        "box_xyxy": [
+          160,
+          60,
+          550,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0327",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 2166,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 606,
+        "box_xyxy": [
+          0,
+          100,
+          610,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 726,
+        "end_frame_exclusive": 1332,
+        "box_xyxy": [
+          0,
+          100,
+          610,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0010",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 11532,
+    "critical_masks": [
+      {
+        "start_frame": 5352,
+        "end_frame_exclusive": 8388,
+        "box_xyxy": [
+          50,
+          0,
+          600,
+          300
+        ]
+      },
+      {
+        "start_frame": 5352,
+        "end_frame_exclusive": 8388,
+        "box_xyxy": [
+          100,
+          300,
+          500,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 5352,
+        "end_frame_exclusive": 8388,
+        "box_xyxy": [
+          0,
+          0,
+          50,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0261",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1246,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 1055,
+        "box_xyxy": [
+          180,
+          100,
+          430,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 1055,
+        "box_xyxy": [
+          0,
+          0,
+          90,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 1055,
+        "box_xyxy": [
+          550,
+          0,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 1055,
+        "box_xyxy": [
+          90,
+          0,
+          100,
+          20
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0105",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 745,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 505,
+        "box_xyxy": [
+          100,
+          40,
+          550,
+          260
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 505,
+        "box_xyxy": [
+          280,
+          260,
+          550,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 505,
+        "box_xyxy": [
+          150,
+          260,
+          280,
+          296
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 505,
+        "box_xyxy": [
+          0,
+          0,
+          100,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0216",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 2141,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 672,
+        "box_xyxy": [
+          60,
+          0,
+          600,
+          340
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 792,
+        "end_frame_exclusive": 1464,
+        "box_xyxy": [
+          60,
+          0,
+          600,
+          340
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0148",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1824,
+    "critical_masks": [
+      {
+        "start_frame": 360,
+        "end_frame_exclusive": 1068,
+        "box_xyxy": [
+          0,
+          40,
+          560,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 360,
+        "end_frame_exclusive": 1068,
+        "box_xyxy": [
+          560,
+          0,
+          640,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0004",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 2040,
+    "critical_masks": [
+      {
+        "start_frame": 192,
+        "end_frame_exclusive": 432,
+        "box_xyxy": [
+          0,
+          150,
+          230,
+          300
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 192,
+        "end_frame_exclusive": 432,
+        "box_xyxy": [
+          410,
+          0,
+          640,
+          150
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0035",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 246,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 123,
+        "box_xyxy": [
+          280,
+          0,
+          550,
+          240
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 123,
+        "box_xyxy": [
+          100,
+          240,
+          640,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0039",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 676,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 388,
+        "box_xyxy": [
+          0,
+          0,
+          520,
+          200
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 388,
+        "box_xyxy": [
+          0,
+          200,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 388,
+        "box_xyxy": [
+          560,
+          0,
+          640,
+          20
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0074",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 540,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 300,
+        "box_xyxy": [
+          190,
+          100,
+          530,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 300,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          100
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 300,
+        "box_xyxy": [
+          0,
+          100,
+          100,
+          344
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0108",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 2112,
+    "critical_masks": [
+      {
+        "start_frame": 192,
+        "end_frame_exclusive": 384,
+        "box_xyxy": [
+          250,
+          100,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 192,
+        "end_frame_exclusive": 384,
+        "box_xyxy": [
+          150,
+          160,
+          250,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 504,
+        "end_frame_exclusive": 696,
+        "box_xyxy": [
+          250,
+          100,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 504,
+        "end_frame_exclusive": 696,
+        "box_xyxy": [
+          150,
+          160,
+          250,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0136",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 651,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 90,
+        "box_xyxy": [
+          0,
+          90,
+          480,
+          330
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 90,
+        "box_xyxy": [
+          480,
+          0,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 90,
+        "box_xyxy": [
+          0,
+          0,
+          480,
+          90
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 90,
+        "box_xyxy": [
+          0,
+          330,
+          480,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0150",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 640,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 84,
+        "box_xyxy": [
+          150,
+          50,
+          500,
+          320
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 84,
+        "box_xyxy": [
+          0,
+          0,
+          126,
+          350
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 84,
+        "box_xyxy": [
+          500,
+          0,
+          640,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0165",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 3110,
+    "critical_masks": [
+      {
+        "start_frame": 388,
+        "end_frame_exclusive": 924,
+        "box_xyxy": [
+          80,
+          180,
+          400,
+          320
+        ]
+      },
+      {
+        "start_frame": 388,
+        "end_frame_exclusive": 924,
+        "box_xyxy": [
+          220,
+          130,
+          400,
+          180
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 388,
+        "end_frame_exclusive": 924,
+        "box_xyxy": [
+          402,
+          0,
+          550,
+          360
+        ]
+      },
+      {
+        "start_frame": 388,
+        "end_frame_exclusive": 924,
+        "box_xyxy": [
+          550,
+          0,
+          560,
+          52
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0198",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 567,
+    "critical_masks": [
+      {
+        "start_frame": 240,
+        "end_frame_exclusive": 387,
+        "box_xyxy": [
+          220,
+          40,
+          640,
+          340
+        ]
+      },
+      {
+        "start_frame": 240,
+        "end_frame_exclusive": 387,
+        "box_xyxy": [
+          0,
+          210,
+          220,
+          264
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 240,
+        "end_frame_exclusive": 387,
+        "box_xyxy": [
+          0,
+          0,
+          220,
+          210
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0231",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 484,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 192,
+        "box_xyxy": [
+          120,
+          120,
+          520,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 192,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          120
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 192,
+        "box_xyxy": [
+          560,
+          120,
+          640,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0234",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 369,
+    "critical_masks": [
+      {
+        "start_frame": 123,
+        "end_frame_exclusive": 246,
+        "box_xyxy": [
+          220,
+          50,
+          480,
+          300
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 123,
+        "end_frame_exclusive": 246,
+        "box_xyxy": [
+          480,
+          0,
+          590,
+          360
+        ]
+      },
+      {
+        "start_frame": 123,
+        "end_frame_exclusive": 246,
+        "box_xyxy": [
+          50,
+          0,
+          120,
+          360
+        ]
+      },
+      {
+        "start_frame": 123,
+        "end_frame_exclusive": 246,
+        "box_xyxy": [
+          120,
+          320,
+          130,
+          340
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0244",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 492,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 180,
+        "box_xyxy": [
+          0,
+          160,
+          430,
+          290
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 180,
+        "box_xyxy": [
+          0,
+          0,
+          430,
+          130
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0253",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 720,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 336,
+        "box_xyxy": [
+          160,
+          100,
+          580,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 336,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          100
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 336,
+        "box_xyxy": [
+          0,
+          100,
+          160,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 336,
+        "box_xyxy": [
+          580,
+          300,
+          640,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0258",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1044,
+    "critical_masks": [
+      {
+        "start_frame": 156,
+        "end_frame_exclusive": 324,
+        "box_xyxy": [
+          0,
+          120,
+          500,
+          340
+        ]
+      },
+      {
+        "start_frame": 156,
+        "end_frame_exclusive": 324,
+        "box_xyxy": [
+          0,
+          0,
+          200,
+          120
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 444,
+        "end_frame_exclusive": 612,
+        "box_xyxy": [
+          0,
+          120,
+          500,
+          340
+        ]
+      },
+      {
+        "start_frame": 444,
+        "end_frame_exclusive": 612,
+        "box_xyxy": [
+          0,
+          0,
+          200,
+          120
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0264",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 456,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 276,
+        "box_xyxy": [
+          0,
+          120,
+          480,
+          340
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 276,
+        "box_xyxy": [
+          0,
+          0,
+          200,
+          120
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 276,
+        "box_xyxy": [
+          480,
+          0,
+          640,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0266",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1210,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 336,
+        "box_xyxy": [
+          140,
+          110,
+          540,
+          340
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 336,
+        "box_xyxy": [
+          260,
+          0,
+          540,
+          110
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 336,
+        "box_xyxy": [
+          540,
+          180,
+          640,
+          300
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 776,
+        "end_frame_exclusive": 1112,
+        "box_xyxy": [
+          140,
+          110,
+          540,
+          340
+        ]
+      },
+      {
+        "start_frame": 776,
+        "end_frame_exclusive": 1112,
+        "box_xyxy": [
+          260,
+          0,
+          540,
+          110
+        ]
+      },
+      {
+        "start_frame": 776,
+        "end_frame_exclusive": 1112,
+        "box_xyxy": [
+          540,
+          180,
+          640,
+          300
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0303",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 915,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 123,
+        "box_xyxy": [
+          48,
+          40,
+          430,
+          230
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 123,
+        "box_xyxy": [
+          0,
+          0,
+          220,
+          40
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 123,
+        "box_xyxy": [
+          0,
+          230,
+          626,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0305",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 3480,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 360,
+        "box_xyxy": [
+          190,
+          100,
+          420,
+          250
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 360,
+        "box_xyxy": [
+          438,
+          50,
+          576,
+          300
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0323",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 438,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 210,
+        "box_xyxy": [
+          0,
+          70,
+          450,
+          340
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 210,
+        "box_xyxy": [
+          60,
+          0,
+          290,
+          70
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 210,
+        "box_xyxy": [
+          450,
+          0,
+          640,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0329",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 246,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 123,
+        "box_xyxy": [
+          200,
+          80,
+          520,
+          350
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 123,
+        "box_xyxy": [
+          140,
+          40,
+          300,
+          350
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 123,
+        "box_xyxy": [
+          16,
+          0,
+          140,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 123,
+        "box_xyxy": [
+          520,
+          0,
+          632,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 123,
+        "box_xyxy": [
+          300,
+          0,
+          520,
+          80
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 123,
+        "box_xyxy": [
+          140,
+          0,
+          300,
+          40
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 123,
+        "box_xyxy": [
+          632,
+          0,
+          634,
+          20
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0349",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1234,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 312,
+        "box_xyxy": [
+          200,
+          90,
+          520,
+          320
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 312,
+        "box_xyxy": [
+          120,
+          130,
+          200,
+          300
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 312,
+        "box_xyxy": [
+          80,
+          120,
+          120,
+          200
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 312,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          90
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 312,
+        "box_xyxy": [
+          520,
+          90,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 312,
+        "box_xyxy": [
+          510,
+          320,
+          520,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0143",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 917,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 696,
+        "box_xyxy": [
+          270,
+          180,
+          470,
+          250
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 696,
+        "box_xyxy": [
+          0,
+          0,
+          200,
+          70
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0243",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1660,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 821,
+        "box_xyxy": [
+          230,
+          180,
+          620,
+          310
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 821,
+        "box_xyxy": [
+          0,
+          0,
+          390,
+          130
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0302",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 4440,
+    "critical_masks": [
+      {
+        "start_frame": 576,
+        "end_frame_exclusive": 1920,
+        "box_xyxy": [
+          170,
+          0,
+          420,
+          220
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 576,
+        "end_frame_exclusive": 1920,
+        "box_xyxy": [
+          80,
+          230,
+          520,
+          354
+        ]
+      },
+      {
+        "start_frame": 576,
+        "end_frame_exclusive": 1920,
+        "box_xyxy": [
+          80,
+          354,
+          190,
+          358
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0320",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 3864,
+    "critical_masks": [
+      {
+        "start_frame": 144,
+        "end_frame_exclusive": 1704,
+        "box_xyxy": [
+          78,
+          130,
+          420,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 144,
+        "end_frame_exclusive": 1704,
+        "box_xyxy": [
+          420,
+          0,
+          562,
+          230
+        ]
+      },
+      {
+        "start_frame": 144,
+        "end_frame_exclusive": 1704,
+        "box_xyxy": [
+          420,
+          230,
+          560,
+          360
+        ]
+      },
+      {
+        "start_frame": 144,
+        "end_frame_exclusive": 1704,
+        "box_xyxy": [
+          80,
+          0,
+          358,
+          100
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0122",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 2928,
+    "critical_masks": [
+      {
+        "start_frame": 144,
+        "end_frame_exclusive": 768,
+        "box_xyxy": [
+          220,
+          110,
+          420,
+          320
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 144,
+        "end_frame_exclusive": 768,
+        "box_xyxy": [
+          80,
+          0,
+          200,
+          350
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0156",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 642,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 27,
+        "box_xyxy": [
+          180,
+          30,
+          500,
+          230
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 27,
+        "box_xyxy": [
+          0,
+          232,
+          500,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0268",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 665,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 377,
+        "box_xyxy": [
+          0,
+          40,
+          640,
+          210
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 377,
+        "box_xyxy": [
+          0,
+          210,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 377,
+        "box_xyxy": [
+          320,
+          0,
+          640,
+          40
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0333",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 4512,
+    "critical_masks": [
+      {
+        "start_frame": 192,
+        "end_frame_exclusive": 1032,
+        "box_xyxy": [
+          100,
+          100,
+          420,
+          270
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 192,
+        "end_frame_exclusive": 1032,
+        "box_xyxy": [
+          424,
+          0,
+          584,
+          340
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0054",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 725,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 110,
+        "box_xyxy": [
+          50,
+          0,
+          640,
+          190
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 110,
+        "box_xyxy": [
+          0,
+          190,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 110,
+        "box_xyxy": [
+          0,
+          124,
+          50,
+          190
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0077",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 692,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 77,
+        "box_xyxy": [
+          50,
+          0,
+          640,
+          200
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 197,
+        "end_frame_exclusive": 274,
+        "box_xyxy": [
+          50,
+          0,
+          640,
+          200
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0117",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 2493,
+    "critical_masks": [
+      {
+        "start_frame": 662,
+        "end_frame_exclusive": 1250,
+        "box_xyxy": [
+          150,
+          70,
+          540,
+          290
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 662,
+        "end_frame_exclusive": 1250,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          70
+        ]
+      },
+      {
+        "start_frame": 662,
+        "end_frame_exclusive": 1250,
+        "box_xyxy": [
+          0,
+          296,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 662,
+        "end_frame_exclusive": 1250,
+        "box_xyxy": [
+          0,
+          70,
+          20,
+          72
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0126",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 2135,
+    "critical_masks": [
+      {
+        "start_frame": 630,
+        "end_frame_exclusive": 1290,
+        "box_xyxy": [
+          150,
+          70,
+          540,
+          290
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 630,
+        "end_frame_exclusive": 1290,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          70
+        ]
+      },
+      {
+        "start_frame": 630,
+        "end_frame_exclusive": 1290,
+        "box_xyxy": [
+          0,
+          296,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 630,
+        "end_frame_exclusive": 1290,
+        "box_xyxy": [
+          0,
+          70,
+          20,
+          72
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0176",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1997,
+    "critical_masks": [
+      {
+        "start_frame": 594,
+        "end_frame_exclusive": 1152,
+        "box_xyxy": [
+          150,
+          70,
+          540,
+          290
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 594,
+        "end_frame_exclusive": 1152,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          70
+        ]
+      },
+      {
+        "start_frame": 594,
+        "end_frame_exclusive": 1152,
+        "box_xyxy": [
+          0,
+          296,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 594,
+        "end_frame_exclusive": 1152,
+        "box_xyxy": [
+          0,
+          70,
+          20,
+          72
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0152",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 2856,
+    "critical_masks": [
+      {
+        "start_frame": 576,
+        "end_frame_exclusive": 1776,
+        "box_xyxy": [
+          150,
+          90,
+          560,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 576,
+        "end_frame_exclusive": 1776,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          90
+        ]
+      },
+      {
+        "start_frame": 576,
+        "end_frame_exclusive": 1776,
+        "box_xyxy": [
+          0,
+          90,
+          150,
+          360
+        ]
+      },
+      {
+        "start_frame": 576,
+        "end_frame_exclusive": 1776,
+        "box_xyxy": [
+          560,
+          180,
+          630,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0009",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 2146,
+    "critical_masks": [
+      {
+        "start_frame": 144,
+        "end_frame_exclusive": 384,
+        "box_xyxy": [
+          0,
+          0,
+          500,
+          270
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 1024,
+        "end_frame_exclusive": 1264,
+        "box_xyxy": [
+          0,
+          0,
+          500,
+          270
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0025",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1776,
+    "critical_masks": [
+      {
+        "start_frame": 96,
+        "end_frame_exclusive": 936,
+        "box_xyxy": [
+          120,
+          80,
+          450,
+          340
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 96,
+        "end_frame_exclusive": 936,
+        "box_xyxy": [
+          450,
+          0,
+          560,
+          360
+        ]
+      },
+      {
+        "start_frame": 96,
+        "end_frame_exclusive": 936,
+        "box_xyxy": [
+          80,
+          0,
+          450,
+          80
+        ]
+      },
+      {
+        "start_frame": 96,
+        "end_frame_exclusive": 936,
+        "box_xyxy": [
+          80,
+          340,
+          450,
+          360
+        ]
+      },
+      {
+        "start_frame": 96,
+        "end_frame_exclusive": 936,
+        "box_xyxy": [
+          80,
+          80,
+          120,
+          310
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0063",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 416,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 64,
+        "box_xyxy": [
+          0,
+          80,
+          640,
+          260
+        ]
+      },
+      {
+        "start_frame": 64,
+        "end_frame_exclusive": 128,
+        "box_xyxy": [
+          0,
+          100,
+          360,
+          340
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 64,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          80
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 64,
+        "box_xyxy": [
+          0,
+          260,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 64,
+        "end_frame_exclusive": 128,
+        "box_xyxy": [
+          400,
+          0,
+          640,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0080",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 2016,
+    "critical_masks": [
+      {
+        "start_frame": 96,
+        "end_frame_exclusive": 1056,
+        "box_xyxy": [
+          140,
+          0,
+          450,
+          240
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 96,
+        "end_frame_exclusive": 1056,
+        "box_xyxy": [
+          80,
+          240,
+          560,
+          360
+        ]
+      },
+      {
+        "start_frame": 96,
+        "end_frame_exclusive": 1056,
+        "box_xyxy": [
+          450,
+          0,
+          550,
+          168
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0086",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1038,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 318,
+        "box_xyxy": [
+          0,
+          80,
+          510,
+          270
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 318,
+        "box_xyxy": [
+          0,
+          0,
+          400,
+          80
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 318,
+        "end_frame_exclusive": 636,
+        "box_xyxy": [
+          0,
+          80,
+          510,
+          270
+        ]
+      },
+      {
+        "start_frame": 318,
+        "end_frame_exclusive": 636,
+        "box_xyxy": [
+          0,
+          0,
+          400,
+          80
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0091",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1440,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 720,
+        "box_xyxy": [
+          80,
+          160,
+          380,
+          320
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 720,
+        "box_xyxy": [
+          160,
+          320,
+          300,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 720,
+        "box_xyxy": [
+          340,
+          0,
+          560,
+          160
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 720,
+        "box_xyxy": [
+          400,
+          160,
+          560,
+          274
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 720,
+        "box_xyxy": [
+          400,
+          274,
+          440,
+          278
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0109",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 730,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 202,
+        "box_xyxy": [
+          40,
+          80,
+          640,
+          260
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 202,
+        "box_xyxy": [
+          0,
+          260,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 202,
+        "box_xyxy": [
+          90,
+          0,
+          640,
+          80
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0119",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1627,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 840,
+        "box_xyxy": [
+          0,
+          0,
+          360,
+          230
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 840,
+        "box_xyxy": [
+          410,
+          0,
+          640,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0121",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1800,
+    "critical_masks": [
+      {
+        "start_frame": 120,
+        "end_frame_exclusive": 840,
+        "box_xyxy": [
+          160,
+          0,
+          460,
+          240
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 120,
+        "end_frame_exclusive": 840,
+        "box_xyxy": [
+          80,
+          240,
+          560,
+          360
+        ]
+      },
+      {
+        "start_frame": 120,
+        "end_frame_exclusive": 840,
+        "box_xyxy": [
+          460,
+          0,
+          560,
+          144
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0149",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 716,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 576,
+        "box_xyxy": [
+          100,
+          0,
+          500,
+          300
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 576,
+        "box_xyxy": [
+          500,
+          0,
+          640,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0159",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 894,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 74,
+        "box_xyxy": [
+          80,
+          30,
+          460,
+          320
+        ]
+      },
+      {
+        "start_frame": 74,
+        "end_frame_exclusive": 150,
+        "box_xyxy": [
+          0,
+          90,
+          640,
+          270
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 74,
+        "box_xyxy": [
+          80,
+          320,
+          380,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 270,
+        "end_frame_exclusive": 344,
+        "box_xyxy": [
+          80,
+          30,
+          460,
+          320
+        ]
+      },
+      {
+        "start_frame": 344,
+        "end_frame_exclusive": 420,
+        "box_xyxy": [
+          0,
+          90,
+          640,
+          270
+        ]
+      },
+      {
+        "start_frame": 270,
+        "end_frame_exclusive": 344,
+        "box_xyxy": [
+          80,
+          320,
+          380,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0169",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1090,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 295,
+        "box_xyxy": [
+          0,
+          130,
+          500,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 295,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          130
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 295,
+        "box_xyxy": [
+          500,
+          130,
+          640,
+          356
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 295,
+        "box_xyxy": [
+          500,
+          356,
+          540,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0170",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 772,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 206,
+        "box_xyxy": [
+          200,
+          0,
+          500,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 102,
+        "box_xyxy": [
+          2,
+          0,
+          200,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 102,
+        "box_xyxy": [
+          536,
+          0,
+          638,
+          360
+        ]
+      },
+      {
+        "start_frame": 102,
+        "end_frame_exclusive": 206,
+        "box_xyxy": [
+          20,
+          0,
+          200,
+          360
+        ]
+      },
+      {
+        "start_frame": 102,
+        "end_frame_exclusive": 206,
+        "box_xyxy": [
+          500,
+          0,
+          620,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0182",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 966,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 200,
+        "box_xyxy": [
+          180,
+          48,
+          440,
+          300
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 104,
+        "box_xyxy": [
+          80,
+          0,
+          180,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 104,
+        "box_xyxy": [
+          440,
+          54,
+          540,
+          304
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 104,
+        "box_xyxy": [
+          180,
+          300,
+          406,
+          320
+        ]
+      },
+      {
+        "start_frame": 104,
+        "end_frame_exclusive": 200,
+        "box_xyxy": [
+          80,
+          0,
+          180,
+          360
+        ]
+      },
+      {
+        "start_frame": 104,
+        "end_frame_exclusive": 200,
+        "box_xyxy": [
+          440,
+          0,
+          522,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0189",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 492,
+    "critical_masks": [
+      {
+        "start_frame": 123,
+        "end_frame_exclusive": 246,
+        "box_xyxy": [
+          50,
+          0,
+          430,
+          300
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 123,
+        "end_frame_exclusive": 246,
+        "box_xyxy": [
+          430,
+          0,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 123,
+        "end_frame_exclusive": 246,
+        "box_xyxy": [
+          0,
+          300,
+          430,
+          360
+        ]
+      },
+      {
+        "start_frame": 123,
+        "end_frame_exclusive": 246,
+        "box_xyxy": [
+          8,
+          0,
+          50,
+          300
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0222",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 548,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 90,
+        "box_xyxy": [
+          80,
+          100,
+          550,
+          260
+        ]
+      },
+      {
+        "start_frame": 90,
+        "end_frame_exclusive": 148,
+        "box_xyxy": [
+          0,
+          60,
+          640,
+          240
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 90,
+        "box_xyxy": [
+          0,
+          260,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 90,
+        "box_xyxy": [
+          528,
+          0,
+          640,
+          100
+        ]
+      },
+      {
+        "start_frame": 90,
+        "end_frame_exclusive": 148,
+        "box_xyxy": [
+          0,
+          240,
+          640,
+          360
+        ]
+      },
+      {
+        "start_frame": 90,
+        "end_frame_exclusive": 148,
+        "box_xyxy": [
+          0,
+          0,
+          640,
+          60
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0281",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 3960,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 840,
+        "box_xyxy": [
+          80,
+          0,
+          440,
+          270
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 840,
+        "box_xyxy": [
+          440,
+          0,
+          620,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 840,
+        "box_xyxy": [
+          80,
+          270,
+          440,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0283",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 2061,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 384,
+        "box_xyxy": [
+          130,
+          100,
+          640,
+          300
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 384,
+        "box_xyxy": [
+          200,
+          50,
+          640,
+          100
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 504,
+        "end_frame_exclusive": 888,
+        "box_xyxy": [
+          130,
+          100,
+          640,
+          300
+        ]
+      },
+      {
+        "start_frame": 504,
+        "end_frame_exclusive": 888,
+        "box_xyxy": [
+          200,
+          50,
+          640,
+          100
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0316",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1680,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 720,
+        "box_xyxy": [
+          80,
+          170,
+          420,
+          340
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 720,
+        "box_xyxy": [
+          80,
+          0,
+          420,
+          170
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0335",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 3840,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 720,
+        "box_xyxy": [
+          220,
+          0,
+          440,
+          190
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 720,
+        "box_xyxy": [
+          80,
+          0,
+          190,
+          360
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 720,
+        "box_xyxy": [
+          190,
+          240,
+          210,
+          350
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0341",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 454,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 86,
+        "box_xyxy": [
+          120,
+          110,
+          560,
+          340
+        ]
+      },
+      {
+        "start_frame": 86,
+        "end_frame_exclusive": 168,
+        "box_xyxy": [
+          0,
+          60,
+          560,
+          300
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 86,
+        "box_xyxy": [
+          560,
+          110,
+          640,
+          340
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 260,
+        "end_frame_exclusive": 346,
+        "box_xyxy": [
+          120,
+          110,
+          560,
+          340
+        ]
+      },
+      {
+        "start_frame": 346,
+        "end_frame_exclusive": 428,
+        "box_xyxy": [
+          0,
+          60,
+          560,
+          300
+        ]
+      },
+      {
+        "start_frame": 260,
+        "end_frame_exclusive": 346,
+        "box_xyxy": [
+          560,
+          110,
+          640,
+          340
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0114",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 578,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 206,
+        "box_xyxy": [
+          180,
+          0,
+          540,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 326,
+        "end_frame_exclusive": 532,
+        "box_xyxy": [
+          180,
+          0,
+          540,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0280",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1848,
+    "critical_masks": [
+      {
+        "start_frame": 288,
+        "end_frame_exclusive": 1008,
+        "box_xyxy": [
+          190,
+          0,
+          420,
+          300
+        ]
+      },
+      {
+        "start_frame": 288,
+        "end_frame_exclusive": 1008,
+        "box_xyxy": [
+          80,
+          180,
+          190,
+          360
+        ]
+      },
+      {
+        "start_frame": 288,
+        "end_frame_exclusive": 1008,
+        "box_xyxy": [
+          190,
+          300,
+          320,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 288,
+        "end_frame_exclusive": 1008,
+        "box_xyxy": [
+          420,
+          0,
+          616,
+          360
+        ]
+      },
+      {
+        "start_frame": 288,
+        "end_frame_exclusive": 1008,
+        "box_xyxy": [
+          80,
+          0,
+          190,
+          180
+        ]
+      },
+      {
+        "start_frame": 288,
+        "end_frame_exclusive": 1008,
+        "box_xyxy": [
+          320,
+          300,
+          420,
+          360
+        ]
+      },
+      {
+        "start_frame": 288,
+        "end_frame_exclusive": 1008,
+        "box_xyxy": [
+          616,
+          0,
+          618,
+          120
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0287",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 2736,
+    "critical_masks": [
+      {
+        "start_frame": 96,
+        "end_frame_exclusive": 816,
+        "box_xyxy": [
+          170,
+          50,
+          450,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 96,
+        "end_frame_exclusive": 816,
+        "box_xyxy": [
+          80,
+          0,
+          170,
+          360
+        ]
+      },
+      {
+        "start_frame": 96,
+        "end_frame_exclusive": 816,
+        "box_xyxy": [
+          170,
+          0,
+          450,
+          50
+        ]
+      },
+      {
+        "start_frame": 96,
+        "end_frame_exclusive": 816,
+        "box_xyxy": [
+          450,
+          0,
+          562,
+          360
+        ]
+      },
+      {
+        "start_frame": 96,
+        "end_frame_exclusive": 816,
+        "box_xyxy": [
+          562,
+          0,
+          566,
+          20
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0056",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1211,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 416,
+        "box_xyxy": [
+          120,
+          90,
+          570,
+          300
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 416,
+        "box_xyxy": [
+          120,
+          0,
+          570,
+          90
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 416,
+        "box_xyxy": [
+          120,
+          300,
+          570,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 536,
+        "end_frame_exclusive": 952,
+        "box_xyxy": [
+          120,
+          90,
+          570,
+          300
+        ]
+      },
+      {
+        "start_frame": 536,
+        "end_frame_exclusive": 952,
+        "box_xyxy": [
+          120,
+          0,
+          570,
+          90
+        ]
+      },
+      {
+        "start_frame": 536,
+        "end_frame_exclusive": 952,
+        "box_xyxy": [
+          120,
+          300,
+          570,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0146",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 446,
+    "critical_masks": [
+      {
+        "start_frame": 106,
+        "end_frame_exclusive": 274,
+        "box_xyxy": [
+          100,
+          20,
+          550,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 84,
+        "box_xyxy": [
+          100,
+          20,
+          550,
+          360
+        ]
+      },
+      {
+        "start_frame": 300,
+        "end_frame_exclusive": 384,
+        "box_xyxy": [
+          100,
+          20,
+          550,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0158",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 400,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 230,
+        "box_xyxy": [
+          40,
+          20,
+          610,
+          340
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 230,
+        "box_xyxy": [
+          80,
+          0,
+          560,
+          20
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0125",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 526,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 126,
+        "box_xyxy": [
+          0,
+          40,
+          640,
+          320
+        ]
+      },
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 126,
+        "box_xyxy": [
+          0,
+          0,
+          600,
+          40
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 246,
+        "end_frame_exclusive": 372,
+        "box_xyxy": [
+          0,
+          40,
+          640,
+          320
+        ]
+      },
+      {
+        "start_frame": 246,
+        "end_frame_exclusive": 372,
+        "box_xyxy": [
+          0,
+          0,
+          600,
+          40
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0245",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 614,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 230,
+        "box_xyxy": [
+          40,
+          40,
+          600,
+          300
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 350,
+        "end_frame_exclusive": 580,
+        "box_xyxy": [
+          40,
+          40,
+          600,
+          300
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0331",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 3306,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 162,
+        "box_xyxy": [
+          100,
+          0,
+          640,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 282,
+        "end_frame_exclusive": 444,
+        "box_xyxy": [
+          100,
+          0,
+          640,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0131",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 492,
+    "critical_masks": [
+      {
+        "start_frame": 123,
+        "end_frame_exclusive": 180,
+        "box_xyxy": [
+          190,
+          16,
+          340,
+          210
+        ]
+      },
+      {
+        "start_frame": 123,
+        "end_frame_exclusive": 180,
+        "box_xyxy": [
+          270,
+          210,
+          340,
+          244
+        ]
+      },
+      {
+        "start_frame": 180,
+        "end_frame_exclusive": 246,
+        "box_xyxy": [
+          90,
+          16,
+          500,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 343,
+        "end_frame_exclusive": 400,
+        "box_xyxy": [
+          190,
+          16,
+          340,
+          210
+        ]
+      },
+      {
+        "start_frame": 343,
+        "end_frame_exclusive": 400,
+        "box_xyxy": [
+          270,
+          210,
+          340,
+          244
+        ]
+      },
+      {
+        "start_frame": 400,
+        "end_frame_exclusive": 466,
+        "box_xyxy": [
+          90,
+          16,
+          500,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0154",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 377,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 114,
+        "box_xyxy": [
+          80,
+          56,
+          560,
+          300
+        ]
+      },
+      {
+        "start_frame": 114,
+        "end_frame_exclusive": 200,
+        "box_xyxy": [
+          100,
+          48,
+          460,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 114,
+        "box_xyxy": [
+          120,
+          0,
+          320,
+          40
+        ]
+      },
+      {
+        "start_frame": 114,
+        "end_frame_exclusive": 200,
+        "box_xyxy": [
+          120,
+          0,
+          320,
+          40
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0277",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 1039,
+    "critical_masks": [
+      {
+        "start_frame": 0,
+        "end_frame_exclusive": 244,
+        "box_xyxy": [
+          190,
+          60,
+          620,
+          350
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 364,
+        "end_frame_exclusive": 608,
+        "box_xyxy": [
+          190,
+          60,
+          620,
+          350
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0053",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 602,
+    "critical_masks": [
+      {
+        "start_frame": 96,
+        "end_frame_exclusive": 152,
+        "box_xyxy": [
+          100,
+          0,
+          500,
+          310
+        ]
+      },
+      {
+        "start_frame": 152,
+        "end_frame_exclusive": 218,
+        "box_xyxy": [
+          190,
+          0,
+          550,
+          360
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 338,
+        "end_frame_exclusive": 394,
+        "box_xyxy": [
+          100,
+          0,
+          500,
+          310
+        ]
+      },
+      {
+        "start_frame": 394,
+        "end_frame_exclusive": 460,
+        "box_xyxy": [
+          190,
+          0,
+          550,
+          360
+        ]
+      }
+    ]
+  },
+  {
+    "pair_id": "twinpast_0256",
+    "width": 640,
+    "height": 360,
+    "fps": 24.0,
+    "total_frames": 3502,
+    "critical_masks": [
+      {
+        "start_frame": 792,
+        "end_frame_exclusive": 1633,
+        "box_xyxy": [
+          200,
+          0,
+          430,
+          230
+        ]
+      }
+    ],
+    "control_masks": [
+      {
+        "start_frame": 792,
+        "end_frame_exclusive": 1633,
+        "box_xyxy": [
+          440,
+          48,
+          640,
+          312
+        ]
+      },
+      {
+        "start_frame": 792,
+        "end_frame_exclusive": 1633,
+        "box_xyxy": [
+          440,
+          312,
+          450,
+          322
+        ]
+      }
+    ]
+  }
+]
